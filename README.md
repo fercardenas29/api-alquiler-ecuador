@@ -36,11 +36,17 @@ Finalmente, el modelo fue expuesto mediante una API REST desarrollada con FastAP
 
 ---
 
+## Repositorio Analisis
+
+https://github.com/fercardenas29/resolution-adalab-persel
+
 ## Instrucciones de uso de la API
 
 La API permite predecir el precio estimado de alquiler de un inmueble.
 
 ### Endpoint
+
+https://api-alquiler-ecuador.onrender.com/docs
 
 ```http
 POST /predict
